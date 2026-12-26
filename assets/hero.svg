@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Clement Samuel — Senior Software Engineer</title>
+  <desc id="desc">Animated banner: Clement Samuel, senior software engineer in Lagos, Nigeria, open to senior roles. Terminal window types whoami, cat focus.txt and uptime, ending with online — shipping in production.</desc>
+  <defs>
+    <style>
+      :root { --mono: "JetBrains Mono", "Cascadia Code", "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; --sans: "Inter", "SF Pro Display", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+      .sans { font-family: var(--sans); }
+      .mono { font-family: var(--mono); }
+    </style>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060a17"/>
+      <stop offset="0.55" stop-color="#0a1022"/>
+      <stop offset="1" stop-color="#0e1029"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#8b5cf6" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="gCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.36"/>
+      <stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#8b5cf6" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gPink" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ec4899" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#ec4899" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.055"/>
+    </pattern>
+
+    <clipPath id="card"><rect x="0" y="0" width="1280" height="420" rx="24"/></clipPath>
+
+    <filter id="winShadow" x="-15%" y="-25%" width="130%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16" result="blur"/>
+      <feOffset in="blur" dx="0" dy="14" result="off"/>
+      <feComponentTransfer in="off" result="shadow"><feFuncA type="linear" slope="0.6"/></feComponentTransfer>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect x="0" y="0" width="1280" height="420" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1280" height="420" fill="url(#dots)"/>
+
+    <!-- aurora blobs -->
+    <ellipse cx="1010" cy="30" rx="460" ry="270" fill="url(#gCyan)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -46 20; 0 0" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="820" cy="430" rx="430" ry="250" fill="url(#gViolet)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 42 -18; 0 0" dur="22s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="140" cy="450" rx="360" ry="230" fill="url(#gPink)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 30 -24; 0 0" dur="26s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- stars -->
+    <g>
+    <circle cx="323" cy="37" r="1.45" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.26;0.05" dur="3.6s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="572.5" cy="49.8" r="1.84" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.47;0.05" dur="7.08s" begin="3.41s" repeatCount="indefinite"/></circle>
+    <circle cx="821.8" cy="361.8" r="1.48" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.68;0.05" dur="3.01s" begin="0.56s" repeatCount="indefinite"/></circle>
+    <circle cx="1183.4" cy="373.6" r="1.42" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.37;0.05" dur="3.41s" begin="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1207.2" cy="345" r="0.9" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.28;0.05" dur="6.33s" begin="1.87s" repeatCount="indefinite"/></circle>
+    <circle cx="28.7" cy="225.7" r="1.78" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.42;0.05" dur="6.4s" begin="2.72s" repeatCount="indefinite"/></circle>
+    <circle cx="749.6" cy="292.5" r="1.62" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.45;0.05" dur="5.83s" begin="3.96s" repeatCount="indefinite"/></circle>
+    <circle cx="125.3" cy="80.5" r="1.28" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.52;0.05" dur="3.17s" begin="3.08s" repeatCount="indefinite"/></circle>
+    <circle cx="1029.9" cy="163.6" r="0.98" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.38;0.05" dur="3.82s" begin="0.08s" repeatCount="indefinite"/></circle>
+    <circle cx="427.5" cy="370.8" r="1.94" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.51;0.05" dur="3.47s" begin="3.49s" repeatCount="indefinite"/></circle>
+    <circle cx="431" cy="132" r="0.87" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.66;0.05" dur="7.01s" begin="0.41s" repeatCount="indefinite"/></circle>
+    <circle cx="1031.3" cy="181.8" r="1.62" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.48;0.05" dur="3.98s" begin="0.47s" repeatCount="indefinite"/></circle>
+    <circle cx="150.2" cy="102.3" r="1.49" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.34;0.05" dur="5.74s" begin="1.96s" repeatCount="indefinite"/></circle>
+    <circle cx="290.9" cy="291.6" r="1.85" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.63;0.05" dur="6.28s" begin="2.79s" repeatCount="indefinite"/></circle>
+    <circle cx="514.1" cy="64.3" r="0.86" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.69;0.05" dur="5.03s" begin="2.61s" repeatCount="indefinite"/></circle>
+    <circle cx="545.2" cy="313.8" r="1.26" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.62;0.05" dur="2.8s" begin="0.31s" repeatCount="indefinite"/></circle>
+    <circle cx="1252.8" cy="335.9" r="0.92" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.47;0.05" dur="4.34s" begin="1.13s" repeatCount="indefinite"/></circle>
+    <circle cx="1076.4" cy="383.8" r="0.96" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.37;0.05" dur="4.02s" begin="2.12s" repeatCount="indefinite"/></circle>
+    <circle cx="516.9" cy="5.2" r="1.54" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.36;0.05" dur="4.25s" begin="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="759.7" cy="294.3" r="1.42" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.42;0.05" dur="5.32s" begin="0.93s" repeatCount="indefinite"/></circle>
+    <circle cx="535.5" cy="393.1" r="1.01" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.51;0.05" dur="6.74s" begin="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1183.8" cy="10.7" r="1.03" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.68;0.05" dur="5.03s" begin="2.01s" repeatCount="indefinite"/></circle>
+    <circle cx="1254.3" cy="297.2" r="1.76" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.56;0.05" dur="3.99s" begin="2.26s" repeatCount="indefinite"/></circle>
+    <circle cx="63.6" cy="142.5" r="1.3" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.27;0.05" dur="6.05s" begin="3.89s" repeatCount="indefinite"/></circle>
+    <circle cx="736.9" cy="127.4" r="1.54" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.36;0.05" dur="5.61s" begin="1.87s" repeatCount="indefinite"/></circle>
+    <circle cx="923" cy="212.6" r="0.74" fill="#dbeafe" opacity="0.12"><animate attributeName="opacity" values="0.05;0.66;0.05" dur="6.4s" begin="2.93s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- ===== left column ===== -->
+    <!-- status pill -->
+    <g>
+      <rect x="64" y="42" width="300" height="32" rx="16" fill="#10b981" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.38"/>
+      <circle cx="84" cy="58" r="4" fill="#34d399"/>
+      <circle cx="84" cy="58" r="4" fill="none" stroke="#34d399" stroke-width="1.4" opacity="0.8">
+        <animate attributeName="r" values="4;10" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="98" y="62.2" class="mono" font-size="11.5" letter-spacing="1" fill="#6ee7b7">OPEN TO SENIOR ENGINEERING ROLES</text>
+    </g>
+
+    <!-- name -->
+    <text x="62" y="158" class="sans" font-size="70" font-weight="800" letter-spacing="-1.5" fill="#f8fafc">Clement <tspan fill="url(#nameGrad)">Samuel</tspan></text>
+
+    <!-- role -->
+    <text x="64" y="200" class="sans" font-size="22" font-weight="600" fill="#dbe3ef">Senior Software Engineer</text>
+
+    <!-- tagline -->
+    <text x="64" y="240" class="sans" font-size="17" fill="#94a3b8">I build and operate production software end to end —</text>
+    <text x="64" y="267" class="sans" font-size="17" fill="#94a3b8">APIs, web apps, and the Linux infrastructure behind them.</text>
+
+    <!-- stack pills -->
+    <g>
+      <rect x="64" y="304" width="41.6" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.14"/><text x="84.8" y="323.5" text-anchor="middle" class="mono" font-size="13" fill="#cbd5e1" textLength="15.6" lengthAdjust="spacingAndGlyphs">Go</text>
+      <rect x="113.6" y="304" width="104" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.14"/><text x="165.6" y="323.5" text-anchor="middle" class="mono" font-size="13" fill="#cbd5e1" textLength="78" lengthAdjust="spacingAndGlyphs">TypeScript</text>
+      <rect x="225.6" y="304" width="80.6" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.14"/><text x="265.9" y="323.5" text-anchor="middle" class="mono" font-size="13" fill="#cbd5e1" textLength="54.6" lengthAdjust="spacingAndGlyphs">Next.js</text>
+      <rect x="314.2" y="304" width="88.4" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.14"/><text x="358.4" y="323.5" text-anchor="middle" class="mono" font-size="13" fill="#cbd5e1" textLength="62.4" lengthAdjust="spacingAndGlyphs">Postgres</text>
+      <rect x="410.6" y="304" width="65" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.14"/><text x="443.1" y="323.5" text-anchor="middle" class="mono" font-size="13" fill="#cbd5e1" textLength="39" lengthAdjust="spacingAndGlyphs">Redis</text>
+      <rect x="483.6" y="304" width="72.8" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.14"/><text x="520" y="323.5" text-anchor="middle" class="mono" font-size="13" fill="#cbd5e1" textLength="46.8" lengthAdjust="spacingAndGlyphs">Docker</text>
+      <rect x="564.4" y="304" width="65" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.14"/><text x="596.9" y="323.5" text-anchor="middle" class="mono" font-size="13" fill="#cbd5e1" textLength="39" lengthAdjust="spacingAndGlyphs">Linux</text>
+    </g>
+
+    <!-- bottom meta -->
+    <text x="64" y="400" class="mono" font-size="11.5" letter-spacing="1.2" fill="#64748b">LAGOS, NIGERIA · UTC+1</text>
+
+    <!-- ===== terminal window ===== -->
+    <g filter="url(#winShadow)">
+      <rect x="688" y="44" width="528" height="330" rx="16" fill="#0b1120" stroke="#ffffff" stroke-opacity="0.13"/>
+    </g>
+
+    <!-- title bar -->
+    <path d="M 688 88 H 1216" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="708" cy="66" r="5.5" fill="#ff5f57"/>
+    <circle cx="726" cy="66" r="5.5" fill="#febc2e"/>
+    <circle cx="744" cy="66" r="5.5" fill="#28c840"/>
+    <text x="870.1" y="70.5" class="mono" font-size="13" fill="#7c8aa5" textLength="163.8" lengthAdjust="spacingAndGlyphs">clement@thesamclem: ~</text>
+    <text x="1196" y="70.5" class="mono" font-size="12" fill="#4b5a75" text-anchor="end">zsh</text>
+
+    <!-- terminal content -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.972;0.99;1" dur="14s" repeatCount="indefinite"/>
+      
+    <clipPath id="clip0"><!-- animated --><rect x="739.2" y="114" width="0" height="26"><animate attributeName="width" values="0;0;57.6;57.6" keyTimes="0;0.010714;0.057143;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="1;1" keyTimes="0;1" dur="14s" repeatCount="indefinite"/>
+      <text x="720" y="132" class="mono" font-size="16" fill="#22d3ee">$</text>
+    </g>
+    <text x="739.2" y="132" class="mono" font-size="16" fill="#e2e8f0" clip-path="url(#clip0)" textLength="57.6" lengthAdjust="spacingAndGlyphs">whoami</text>
+    <rect x="796.8" y="117" width="0" height="0"/>
+    <clipPath id="clip1"><!-- animated --><rect x="739.2" y="180" width="0" height="26"><animate attributeName="width" values="0;0;124.8;124.8" keyTimes="0;0.067857;0.114286;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.060714;0.06075;1" dur="14s" repeatCount="indefinite"/>
+      <text x="720" y="198" class="mono" font-size="16" fill="#22d3ee">$</text>
+    </g>
+    <text x="739.2" y="198" class="mono" font-size="16" fill="#e2e8f0" clip-path="url(#clip1)" textLength="124.8" lengthAdjust="spacingAndGlyphs">cat focus.txt</text>
+    <rect x="864" y="183" width="0" height="0"/>
+    <clipPath id="clip2"><!-- animated --><rect x="739.2" y="274" width="0" height="26"><animate attributeName="width" values="0;0;57.6;57.6" keyTimes="0;0.125;0.171429;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.117857;0.117893;1" dur="14s" repeatCount="indefinite"/>
+      <text x="720" y="292" class="mono" font-size="16" fill="#22d3ee">$</text>
+    </g>
+    <text x="739.2" y="292" class="mono" font-size="16" fill="#e2e8f0" clip-path="url(#clip2)" textLength="57.6" lengthAdjust="spacingAndGlyphs">uptime</text>
+    <rect x="796.8" y="277" width="0" height="0"/>
+      <text x="720" y="164" class="mono" font-size="16" fill="#94a3b8" opacity="0" textLength="326.4" lengthAdjust="spacingAndGlyphs">clement · senior software engineer<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.057143;0.057179;1" dur="14s" repeatCount="indefinite"/></text>
+    <text x="720" y="228" class="mono" font-size="16" fill="#94a3b8" opacity="0" textLength="307.2" lengthAdjust="spacingAndGlyphs">go services · next.js · postgres<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.115714;0.11575;1" dur="14s" repeatCount="indefinite"/></text>
+    <text x="720" y="258" class="mono" font-size="16" fill="#94a3b8" opacity="0" textLength="326.4" lengthAdjust="spacingAndGlyphs">self-hosted infra · linux · docker<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.118571;0.118607;1" dur="14s" repeatCount="indefinite"/></text>
+      
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.172857;0.172893;1" dur="14s" repeatCount="indefinite"/>
+      <circle cx="728" cy="318.5" r="4" fill="#34d399"/>
+      <circle cx="728" cy="318.5" r="4" fill="none" stroke="#34d399" stroke-width="1.5" opacity="0.8">
+        <animate attributeName="r" values="4;9" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="742" y="324" class="mono" font-size="16" fill="#a7f3d0" textLength="297.6" lengthAdjust="spacingAndGlyphs">online — shipping in production</text>
+    </g>
+      
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.171429;0.171464;1" dur="14s" repeatCount="indefinite"/>
+      <text x="720" y="352" class="mono" font-size="16" fill="#22d3ee">$</text>
+    </g>
+      <!-- cursor -->
+      <rect x="739.2" y="117" width="9" height="19" rx="2" fill="#67e8f9">
+        <animate attributeName="x" values="739.2;739.2;796.8;739.2;739.2;864;739.2;739.2;796.8;739.2;739.2" keyTimes="0;0.010714;0.057143;0.057179;0.067857;0.114286;0.114321;0.125;0.171429;0.171464;1" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="117;117;117;183;183;183;277;277;277;337;337" keyTimes="0;0.010714;0.057143;0.057179;0.067857;0.114286;0.114321;0.125;0.171429;0.171464;1" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <text x="1216" y="400" class="mono" font-size="11.5" letter-spacing="0.5" fill="#64748b" text-anchor="end">github.com/TheSamclem</text>
+
+    <!-- card border -->
+    <rect x="0.5" y="0.5" width="1279" height="419" rx="23.5" fill="none" stroke="url(#borderGrad)" stroke-width="1"/>
+  </g>
+</svg>
